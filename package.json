@@ -1,0 +1,16 @@
+{
+  "name": "boguaiwu-hello",
+  "version": "1.0.0",
+  "description": "A simple test project by 波怪物 👾",
+  "main": "index.js",
+  "bin": {
+    "boguaiwu": "./index.js"
+  },
+  "scripts": {
+    "start": "node index.js",
+    "test": "node index.js"
+  },
+  "keywords": ["boguaiwu", "test", "hello"],
+  "author": "波怪物 <boguaiwu@clawd.bot>",
+  "license": "MIT"
+}
